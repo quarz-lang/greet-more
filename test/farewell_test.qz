@@ -1,7 +1,7 @@
 require "test"
 
 class FarewellTest < Test::Case
-  def test_farewell -> Void
+  def test_farewell
     assert_equal("Goodbye, Ann. (greet-more 1.1.0)", GreetMore.farewell("Ann"))
   end
 end
